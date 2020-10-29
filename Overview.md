@@ -1,1 +1,4 @@
-An all encompassing bot design to allow Minecraft servers to integrate with their discord server.
+### An Overview
+Verification bot is an idea that popped into my head a few months ago. I wasn't entirely sure where I wanted to go with the bot yet, so I wrote a prototype of this project in a private repository. In doing so I was able to learn what I wanted to do, and what I didn't want to do.
+
+The idea is simple: integrating Minecraft servers with their discords. Now, there are a few resources out there that already do this, but I want to do so in a unique way. Firstly, when a production build is released, this service removes the need for much programming knowledge. The bot manages server data by discord server ids, and thus removes the need for each Minecraft server to configure their bot. Secondly, I want to encompass a lot of aspects. I won't mention all of the plan features, but they range from the ability to check a user's status in game, to a fully functional API allowing developers, with keys you provide them, to access your data and create new things with it.
