@@ -8,7 +8,7 @@ Before we start, you're going to want your discord server's id and a randomly ge
 
 If you're not sure on how to get your servers id please visit [https://support.discord.com/hc/en-us/articles/206346498-Where-can-I-find-my-User-Server-Message-ID-](this) link. 
 
-As for a token, you can go [https://randomkeygen.com/](here) and select one you deem fit.
+As for a token, you can go to [https://randomkeygen.com/](here) and select one you deem fit.
 
 For the sake of this tutorial, I'm going to pre-define my values for use in the next steps.
 My id will be: 1223123123
