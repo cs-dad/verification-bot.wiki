@@ -14,3 +14,6 @@ This value is a link to your discord server.
 
 ### verified-prefix
 This value tells the server if it should format chat messages with verification prefixes. If this is set to true, verified players that allow it will have a check next to their name in chat.
+
+### api-token
+Due to the nature of how the API works, the only way to access your data is through an API token. This is also true for the server itself. When setting up, you initially set this. For now, there's no other way to reset this without purging your data from the database.
