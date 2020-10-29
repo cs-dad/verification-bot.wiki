@@ -35,6 +35,6 @@ Let's say my server's ip was 127.0.0.1, with the configuration I did earlier, I 
 
 The bot will then respond with a success or error message. The messages are designed to be intuitive, so if there's an error, you can usually fix it with ease. If the bot responds with this
 
-![](https://imgur.com/a/9MKV8Yf)
+![](https://i.imgur.com/hIlImA8.png)
 
 message, you're good to go. Your servers are now integrated.
