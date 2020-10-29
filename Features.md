@@ -22,8 +22,8 @@ This command is designed to allow players to toggle features they don't want. Th
 ## Chat Verification
 If the server has the setting on in their configuration, and a verified player has the preference on, their message will be pre-formatted to indicate their verification status. You can also hover over the arrow to view their discord tag.
 
-Base Message:
+Base Message:[br]
 ![](https://i.imgur.com/FEb1aGM.png)
 
-Indicated Discord:
+Indicated Discord:[br]
 ![](https://i.imgur.com/T3VJj3u.png)
