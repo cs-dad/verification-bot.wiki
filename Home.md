@@ -1,1 +1,1 @@
-Welcome to the verification-bot wiki!
+Hi, and welcome to the verification-bot wikipedia. This section of the repository is designed to assist the average end user on how to use each element of this project's provided service. I should note as of writing this, nothing is in a production build. I'm providing this, alongside releases and a SETUP.MD, in order to provide people that want to learn from or expand upon this resource the ability to do so.
