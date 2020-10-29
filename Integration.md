@@ -31,7 +31,7 @@ All that you have to do now is run the setup command.
 ?setup <ip:port> <token>
 
 Let's say my server's ip was 127.0.0.1, with the configuration I did earlier, I would run:
-?setup 127.0.0.1:8080 0SYjzsLg5XIQywUyLLVUNgf6t39rhxWw
+`?setup 127.0.0.1:8080 0SYjzsLg5XIQywUyLLVUNgf6t39rhxWw`
 
 The bot will then respond with a success or error message. The messages are designed to be intuitive, so if there's an error, you can usually fix it with ease. If the bot responds with this
 
