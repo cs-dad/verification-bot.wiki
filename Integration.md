@@ -37,4 +37,4 @@ The bot will then respond with a success or error message. The messages are desi
 
 ![](https://imgur.com/a/9MKV8Yf)
 
-message, you're good to go. Your server's are now integrated.
+message, you're good to go. Your servers are now integrated.
