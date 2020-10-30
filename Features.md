@@ -20,7 +20,7 @@ This command is designed to allow players to toggle features they don't want. Th
 ![](https://i.imgur.com/mhVV1q1.png)
 
 ## /status
-This command is designed to allow players to check the discord status of in-game players. As long as the target player is online, and have the preference toggled to on, this command will work. Players can also check their own status simply by leaving the argument out.
+This command is designed to allow players to check the discord status of in-game players. As long as the target player is online, and has the preference toggled to on, this command will work. Players can also check their own status simply by leaving the argument out.
 
 ![](https://cdn.discordapp.com/attachments/533373910696329236/771720091435270154/2020-10-30_08.59.35.png)
 ![](https://cdn.discordapp.com/attachments/533373910696329236/771718915066691584/2020-10-30_08.54.51.png)
