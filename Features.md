@@ -1,7 +1,7 @@
 ### Bot
 As of writing this, the bot includes two primary commands. The setup command found in configuration, and a verification command.
 
-With the verification command, you run ?verify <linking_code> in a channel once you've typed /link in-game (or were kicked if strict-verification is on), to fully integrate your Minecraft account with your discord account. If the code if valid, and pending, the bot will verify the user.
+With the verification command, you run ?verify <linking_code> in a channel once you've typed /link in-game (or were kicked if strict-verification is on), to fully integrate your Minecraft account with your discord account. If the code is valid, and pending, the bot will verify the user.
 
 ### Plugin
 
